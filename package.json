@@ -1,0 +1,11 @@
+{
+  "name": "hardees-by-the-turnpike-net",
+  "private": true,
+  "type": "module",
+  "description": "Hardees By The Turnpike Net \u2014 the draum port of Hardee's by the Turnpike (neon highway driving game), served as its own static GitHub Pages site",
+  "scripts": {
+    "build:site": "node scripts/build-static.mjs",
+    "serve": "node scripts/serve.mjs",
+    "play": "npm run build:site && npm run serve"
+  }
+}

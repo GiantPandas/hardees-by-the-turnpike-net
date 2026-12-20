@@ -1,0 +1,7 @@
+node_modules/
+dist-site/
+.draum/
+*.log
+
+# skap scratch: renders, traces, viewer state beside an asset
+.skap/
